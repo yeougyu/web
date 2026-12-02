@@ -1,0 +1,80 @@
+.icon_hugeicons_user {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask: url('https://api.iconify.design/hugeicons/user.svg') no-repeat center / contain;
+  -webkit-mask: url('https://api.iconify.design/hugeicons/user.svg') no-repeat center / contain;
+}
+
+.icon_hugeicons_menu_two_line {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask: url('https://api.iconify.design/hugeicons/menu-two-line.svg') no-repeat center / contain;
+  -webkit-mask: url('https://api.iconify.design/hugeicons/menu-two-line.svg') no-repeat center / contain;
+}
+
+.icon_mdi_home {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask: url('https://api.iconify.design/mdi/home.svg') no-repeat center / contain;
+  -webkit-mask: url('https://api.iconify.design/mdi/home.svg') no-repeat center / contain;
+}
+
+.icon_mingcute_transfer_line {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask: url('https://api.iconify.design/mingcute/transfer-line.svg') no-repeat center / contain;
+  -webkit-mask: url('https://api.iconify.design/mingcute/transfer-line.svg') no-repeat center / contain;
+}
+
+.icon_carbon_financial_assets {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask: url('https://api.iconify.design/carbon/financial-assets.svg') no-repeat center / contain;
+  -webkit-mask: url('https://api.iconify.design/carbon/financial-assets.svg') no-repeat center / contain;
+}
+
+.icon_famicons_card_outline {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask: url('https://api.iconify.design/famicons/card-outline.svg') no-repeat center / contain;
+  -webkit-mask: url('https://api.iconify.design/famicons/card-outline.svg') no-repeat center / contain;
+}
+
+.icon_solar_document_line_duotone {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask: url('https://api.iconify.design/solar/document-line-duotone.svg') no-repeat center / contain;
+  -webkit-mask: url('https://api.iconify.design/solar/document-line-duotone.svg') no-repeat center / contain;
+}
+
+.icon_hugeicons_customer_service_01 {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask: url('https://api.iconify.design/hugeicons/customer-service-01.svg') no-repeat center / contain;
+  -webkit-mask: url('https://api.iconify.design/hugeicons/customer-service-01.svg') no-repeat center / contain;
+}
+
+.icon_ic_round_search {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask: url('https://api.iconify.design/ic/round-search.svg') no-repeat center / contain;
+  -webkit-mask: url('https://api.iconify.design/ic/round-search.svg') no-repeat center / contain;
+}
